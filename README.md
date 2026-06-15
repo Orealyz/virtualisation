@@ -49,7 +49,7 @@ mspr-infra/
 
 ### Hyperviseur : Proxmox VE
 
-Les deux déploiements s'appuient sur **Proxmox VE 8.x**, hyperviseur de type 1 open-source basé sur KVM + LXC. Ce choix est justifié dans les docs de chaque client, mais les raisons communes sont :
+Les deux déploiements s'appuient sur **Proxmox VE 9.2-1**, hyperviseur de type 1 open-source basé sur KVM + LXC. Ce choix est justifié dans les docs de chaque client, mais les raisons communes sont :
 
 - Interface web intégrée, pas de licence commerciale
 - Gestion native des snapshots et sauvegardes (Proxmox Backup Server compatible)

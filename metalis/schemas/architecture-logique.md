@@ -5,7 +5,7 @@
 ```mermaid
 graph TD
     subgraph Physique["Hôte physique — Mini-PC / VPS"]
-        PVE["Proxmox VE 8.x"]
+        PVE["Proxmox VE 9.2-1"]
 
         subgraph VLAN30["VLAN 30 — Serveurs (192.168.30.0/24)"]
             DC["vm-dc\nWindows Server 2022\nActive Directory + DNS\n192.168.30.10"]

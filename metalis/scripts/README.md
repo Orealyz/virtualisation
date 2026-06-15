@@ -10,7 +10,7 @@
 
 ## Prérequis
 
-- Proxmox VE 8.x installé et accessible
+- Proxmox VE 9.2-1 installé et accessible
 - `pvesh` disponible (CLI Proxmox, installé par défaut sur le nœud)
 - Accès SSH au nœud Proxmox
 

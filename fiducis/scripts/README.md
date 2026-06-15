@@ -10,7 +10,7 @@
 
 ## Prérequis
 
-- Proxmox VE 8.x installé sur le nœud Bordeaux
+- Proxmox VE 9.2-1 installé sur le nœud Bordeaux
 - Accès SSH root au nœud Proxmox
 - `pvesh` disponible (CLI Proxmox natif)
 
