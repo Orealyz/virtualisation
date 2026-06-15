@@ -1,0 +1,11 @@
+# Fichiers sensibles — ne jamais committer
+vars.env
+*.key
+*.pem
+wg-*.conf
+
+# Fichiers temporaires
+*.tmp
+*.log
+.DS_Store
+Thumbs.db
